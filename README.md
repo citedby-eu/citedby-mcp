@@ -53,6 +53,25 @@ codex mcp add citedby --url https://citedby.eu/mcp
 - "Does example.com have a working llms.txt?"
 - "Which domains link to example.com?"
 
+## Before you deploy (Lovable, Bolt, Cursor, Claude Code)
+
+Sites built with AI site builders often ship pages AI crawlers cannot read (an empty `<div id="root">`, a robots.txt that blocks GPTBot, no `llms.txt`). Add CitedBy to your tool, then paste this prompt before you publish or hand the site to a client:
+
+```
+Before we deploy, use the CitedBy tools on <your preview or live URL>:
+1. check_page on the home page and on the most important landing page.
+2. check_ai_crawler_access on the domain.
+3. check_llms_txt on the domain.
+Give me the findings as a short list, worst first, each with the exact fix. Apply the fixes you can make in this project, then run the same checks again and tell me what changed. Say plainly what a tool could not check.
+```
+
+Notes, so the result is honest:
+
+- The checks run on our server and fetch a public address. `localhost` and sign-in-protected previews cannot be checked; use the published preview URL.
+- CitedBot obeys robots.txt. If your preview disallows all crawlers, the tool says so instead of scoring the page. That is itself a finding for a site you want found.
+- `check_page` reads one page. Run it on each page that matters, or use the whole-site audit linked below.
+- For a CI gate instead of a prompt, use [citedby-check](https://github.com/citedby-eu/citedby-check) (the same crawler-access check as a GitHub Action).
+
 ## Limits
 
 40 checks an hour from one address; a result is reused for up to 6 hours (1 hour for a page check). `check_page` is one page. A whole-site audit, with every page up to your plan's limit and the exact fix for each, is at https://citedby.eu/plans.
