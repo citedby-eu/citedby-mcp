@@ -4,6 +4,8 @@ By [CitedBy](https://citedby.eu). Ask your AI tool to check whether a website ca
 
 Server address: `https://citedby.eu/mcp` (MCP Streamable HTTP, no sign-in). Page with the same instructions: https://citedby.eu/mcp-server
 
+No AI tool at hand? The AI crawler check runs free in the browser: https://citedby.eu/tools/ai-crawler-check?utm_source=github&utm_medium=referral&utm_campaign=hero_links_202612&utm_content=gh_mcp
+
 ## Tools
 
 | Tool | What you get |
