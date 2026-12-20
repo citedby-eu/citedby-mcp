@@ -82,4 +82,6 @@ Check your own site in the browser, free, no account (up to 10 pages): https://c
 
 Also from CitedBy: [citedby-check](https://github.com/citedby-eu/citedby-check), the same AI-crawler check as a command-line tool and GitHub Action.
 
+Partner programme: 30% of what each client you send pays, excl. VAT, 12 months on plans: [citedby.eu/partners](https://citedby.eu/partners?utm_source=github&utm_medium=directory&utm_campaign=partners_202612&utm_content=res17187_03)
+
 Questions: hello@citedby.eu. MIT licence.
